@@ -6,7 +6,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=ESK Kernel for xaga by bachnxuan @ esk-project
+kernel.string=ESK Kernel for plato by bachnxuan and AlcInt @ esk-project
 do.devicecheck=0
 do.modules=0
 do.systemless=0
